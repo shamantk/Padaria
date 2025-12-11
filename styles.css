@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7ea;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #d2691e;
+    padding: 10px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.header-logo img {
+    height: 55px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+
+.btn-login {
+    background: #fff;
+    color: #d2691e !important;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+/* DESTAQUE */
+.destaque {
+    text-align: center;
+    padding: 30px 10%;
+    background-color: #f8e8ca;
+}
+
+.destaque h1 {
+    font-size: 3rem;
+    color: #d2691e;
+    margin-bottom: 10px;
+}
+
+.destaque-resumo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.destaque img {
+    width: 350px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.destaque-resumo p {
+    text-align: left;
+    max-width: 350px;
+    font-size: 1.2rem;
+}
+
+.btn-principal {
+    display: inline-block;
+    background: #d2691e;
+    padding: 12px 22px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.btn-principal:hover {
+    background: #b45b19;
+}
+
+.cardapio {
+    padding: 50px 5%;
+    background-color: #fff7ea;
+    text-align: center;
+    margin-top: 40px;
+    border-radius: 20px 20px 0 0;
+}
+
+.cardapio h2,
+.cardapio h3 {
+    color: #d2691e;
+    font-weight: bold;
+}
+
+.cardapio > img {
+    width: 70%;
+    max-width: 900px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+
+.card {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-food {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+
+.food-img {
+    width: 100%;
+    height: 160px;   
+    object-fit: cover;  
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+footer {
+    background-color: #d2691e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
